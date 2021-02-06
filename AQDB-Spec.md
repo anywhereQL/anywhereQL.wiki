@@ -27,7 +27,7 @@ RootDirectory (DB Name)
   "definition": {
    "c1": {
       "Type": "INT",
-      "definition": "Primary key UNIQUE"...
+      "definition": "Primary key UNIQUE"
    },
    "c2": {
       "Type": "STRING"
