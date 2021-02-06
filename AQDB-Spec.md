@@ -12,9 +12,9 @@ RootDirectory (DB Name)
 ## .db.metainfo.json
 ```json
 {
-  version: 1.0,
-  name: "DB Name",
-  tables: [...]
+  "version": 1.0,
+  "name": "DB Name",
+  "tables": ["t1", "t2"]
 }
 ```
 
@@ -23,11 +23,14 @@ RootDirectory (DB Name)
 {
   "version": 1.0,
   "name": "Table Name",
-  "columns": [...],
+  "columns": ["c1", "c2"],
   "definition": {
-   "colName": {
-      Type: INT...,
-      definition: "Primary key UNIQUE"...
+   "c1": {
+      "Type": "INT",
+      "definition": "Primary key UNIQUE"...
    },
+   "c2": {
+      "Type": "STRING"
+   }
 }
 ```
